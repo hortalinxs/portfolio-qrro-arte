@@ -1,0 +1,8 @@
+{
+  "name": "Portfolio de Cine - Qrro",
+  "description": "Portfolio profesional de Francisco López Balsalobre, Atrezzo y Arte en Cine y Series.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
